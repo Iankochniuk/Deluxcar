@@ -1,0 +1,99 @@
+.hero {
+  position: relative;
+  background: url("../img/hero.jpg.jpg") center center / cover no-repeat;
+  min-height: 60vh;
+}
+
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+.hero h1 {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(10);
+  }
+}
+.services {
+  background-color: #f8f9fa;
+}
+
+.services .card {
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.services .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.gallery {
+  background-color: #fff;
+}
+
+.gallery-img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+@media (max-width: 768px) {
+  .hero {
+    height: 50vh;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 576px) {
+  .services .card {
+    padding: 1.5rem;
+  }
+}
+@media (max-width: 576px) {
+  .gallery-img {
+    margin-bottom: 1rem;
+  }
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 768px) {
+  .hero {
+    min-height: 50vh;
+  }
+}
+
+
